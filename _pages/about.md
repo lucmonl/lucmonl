@@ -17,7 +17,7 @@ I am also broadly interested in novel machine learning optimization (Muon, Shamp
 Publication
 ======
 1. Fine-tuning SteerLM without Intermediate Guidance. \
-  **Zhijie Chen**, Wei-cheng Chang, Si Si, Ngot Bui, Cho-jui Hsieh, Arindam Banerjee, Inderjit Dhillon. Preprint.
+  **Zhijie Chen**, Wei-Cheng Chang, Si Si, Ngot Bui, Cho-Jui Hsieh, Arindam Banerjee, Inderjit Dhillon. Preprint.
 
 1. Sketched Adaptive Federated Learning: A Sharp Convergence Analysis. \
   **Zhijie Chen**, Qiaobo Li, Arindam Banerjee. NeurIPS 2025.

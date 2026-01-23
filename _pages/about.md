@@ -19,7 +19,7 @@ Publication
 1. Fine-tuning SteerLM without Intermediate Guidance. \
   **Zhijie Chen**, Wei-Cheng Chang, Si Si, Ngot Bui, Cho-Jui Hsieh, Arindam Banerjee, Inderjit Dhillon. Preprint.
 
-1. Sketched Adaptive Federated Learning: A Sharp Convergence Analysis. \
+1. Sketched Adaptive Distributed Learning: A Sharp Convergence Analysis. \
   **Zhijie Chen**, Qiaobo Li, Arindam Banerjee. NeurIPS 2025.
 
 1.  Sketched Gaussian Mechanism for Private Federated Learning. \

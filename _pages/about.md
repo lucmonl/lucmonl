@@ -31,39 +31,39 @@ Publication
   **Zhijie Chen**, Wei-Cheng Chang, Si Si, Ngot Bui, Cho-Jui Hsieh, Arindam Banerjee, Inderjit Dhillon. Preprint.
 
     <details class="publication-tldr">
-      <summary>TLDR</summary>
+      <summary>TL;DR</summary>
       <p>Combines complementary attribute supervision across clients to learn a shared steering direction and calibration curve, enabling fine-grained generation control while preserving client-specific adaptation.</p>
     </details>
 
-1. [Sketched Adaptive Distributed Learning: A Sharp Convergence Analysis.]('https://proceedings.neurips.cc/paper_files/paper/2025/file/308224aa2da89a3b4257d95b8b2be634-Paper-Conference.pdf') \
+1. [Sketched Adaptive Distributed Learning: A Sharp Convergence Analysis.](https://proceedings.neurips.cc/paper_files/paper/2025/file/308224aa2da89a3b4257d95b8b2be634-Paper-Conference.pdf) \
   **Zhijie Chen**, Qiaobo Li, Arindam Banerjee. NeurIPS 2025.
 
     <details class="publication-tldr">
-      <summary>TLDR</summary>
+      <summary>TL;DR</summary>
       <p>Develops adaptive distributed learning algorithms with a high-probability communication bound that grows only logarithmically with model dimension.</p>
     </details>
 
-1.  [Sketched Gaussian Mechanism for Private Federated Learning.]('https://papers.nips.cc/paper_files/paper/2025/file/bef4c645dd0754c36c55b75af8c57216-Paper-Conference.pdf') \
+1.  [Sketched Gaussian Mechanism for Private Federated Learning.](https://papers.nips.cc/paper_files/paper/2025/file/bef4c645dd0754c36c55b75af8c57216-Paper-Conference.pdf) \
   Qiaobo Li, **Zhijie Chen**, Arindam Banerjee, NeurIPS Spotlight 2025.
 
     <details class="publication-tldr">
-      <summary>TLDR</summary>
+      <summary>TL;DR</summary>
       <p>Jointly analyzes sketching and Gaussian noise using Rényi differential privacy to obtain sharper, more flexible privacy guarantees for federated learning.</p>
     </details>
 
-1. [Truncate without Fear: Module Aggregation and Redistribution in Federated Low-Rank Adaptation.]('https://openreview.net/pdf?id=U8V2n9kquU') \
+1. [Truncate without Fear: Module Aggregation and Redistribution in Federated Low-Rank Adaptation.](https://openreview.net/pdf?id=U8V2n9kquU) \
   **Zhijie Chen**, Yuxing Liu, Tong Zhang, Arindam Banerjee. Modular, Collaborative, and Decentralized Deep Learning Workshop at ICLR 2025.
 
     <details class="publication-tldr">
-      <summary>TLDR</summary>
+      <summary>TL;DR</summary>
       <p>Uses SVD truncation to aggregate and redistribute federated LoRA updates, with theory showing that truncation error has a negligible effect on convergence guarantees.</p>
     </details>
 
-1. [Optimization and Generalization Guarantees for Weight Normalization.]('https://arxiv.org/pdf/2409.08935') \
+1. [Optimization and Generalization Guarantees for Weight Normalization.](https://arxiv.org/pdf/2409.08935) \
    Pedro Cisneros-Velarde, **Zhijie Chen**, Sanmi Koyejo, Arindam Banerjee, TMLR, 2025.
 
     <details class="publication-tldr">
-      <summary>TLDR</summary>
+      <summary>TL;DR</summary>
       <p>Derives a Hessian spectral-norm bound that depends on network width and weight-normalization parameters, helping explain the observed convergence behavior of weight-normalized networks.</p>
     </details>
 

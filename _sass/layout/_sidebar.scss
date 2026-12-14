@@ -262,3 +262,15 @@
     }
   }
 }
+
+// Keep profile icons crisp and aligned without relying on icon fonts.
+.author__urls .sidebar-icon {
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  margin-right: 0.5em;
+  vertical-align: -0.2em;
+
+  &--linkedin { color: #0a66c2; }
+  &--google-scholar { color: #4285f4; }
+}

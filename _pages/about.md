@@ -7,12 +7,15 @@ redirect_from:
   - /about.html
 ---
 
-I am a CS PhD candidate at the University of Illinois at Urbana-Champaign (UIUC) advised by Prof. [Arindam Banerjee](https://arindam.cs.illinois.edu/). I also obtained Master of Science Computer Science degree at UIUC. My reseach interests lie in machine learning optimization, with focus on algorithmic efficiency and geometric structure in large language models (LLMs). My research works aim to explain:
+I am a PhD candidate in Computer Science at the University of Illinois Urbana-Champaign (UIUC), advised by Prof. [Arindam Banerjee](https://arindam.cs.illinois.edu/). I also earned my M.S. in Computer Science at UIUC.
 
-- How modern optimization algorithms drive deep learning advancements while maintaining superior efficiency.
-- How the underlying geometry of LLMs empowers unique weight space manipulation techniques such as task arithmetic and model merging.
+My research focuses on **efficient machine learning optimization through parameter-space geometry**, with an emphasis on large language models. I combine theoretical analysis with empirical studies to understand how the structure of model parameters and updates can guide efficient training and adaptation.
 
-I am also broadly interested in novel machine learning optimization (Muon, Shampoo variants) and their applications in LLMs.
+My research spans two directions:
+
+- **Geometry-inspired optimization:** I develop algorithms that use curvature, spectral structure, and the geometry of parameter updates to improve learning under computational and communication constraints. Examples include sketching methods for adaptive and Muon-style distributed optimization.
+- **Geometry-guided learning from limited supervision:** I develop algorithms that leverage geometric structure in parameter space to make more effective use of sparse or heterogeneous supervision. For example, shared steering enables controllable generation beyond local supervision while preserving client-specific behavior.
+
 
 Publication
 ======
@@ -24,7 +27,7 @@ Publication
   **Zhijie Chen**, Wei-Cheng Chang, Si Si, Ngot Bui, Cho-Jui Hsieh, Arindam Banerjee, Inderjit Dhillon. Preprint. \
   **TLDR:** Combines complementary attribute supervision across clients to learn a shared steering direction and calibration curve, enabling fine-grained generation control while preserving client-specific adaptation.
 
-1. Sketched Adaptive Distributed Learning: A Sharp Convergence Analysis. \
+1. [Sketched Adaptive Distributed Learning: A Sharp Convergence Analysis.]({{'https://proceedings.neurips.cc/paper_files/paper/2025/file/308224aa2da89a3b4257d95b8b2be634-Paper-Conference.pdf'}}) \
   **Zhijie Chen**, Qiaobo Li, Arindam Banerjee. NeurIPS 2025. \
   **TLDR:** Develops adaptive distributed learning algorithms with a high-probability communication bound that grows only logarithmically with model dimension.
 

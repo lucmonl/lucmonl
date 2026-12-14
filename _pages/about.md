@@ -16,7 +16,10 @@ I am also broadly interested in novel machine learning optimization (Muon, Shamp
 
 Publication
 ======
-1. Fine-tuning SteerLM without Intermediate Guidance. \
+1. [SONU: Communication-Efficient Orthonormalized Updates via Sketching]({{ '/files/sonu_paper.pdf' | relative_url }}). \
+  **Zhijie Chen**, Minjia Zhang, Arindam Banerjee. Preprint.
+
+1. [CoSteer: Federated Steering under Heterogeneous Attribute Coverage]({{ '/files/costeer_paper.pdf' | relative_url }}). \
   **Zhijie Chen**, Wei-Cheng Chang, Si Si, Ngot Bui, Cho-Jui Hsieh, Arindam Banerjee, Inderjit Dhillon. Preprint.
 
 1. Sketched Adaptive Distributed Learning: A Sharp Convergence Analysis. \

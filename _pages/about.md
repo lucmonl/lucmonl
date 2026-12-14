@@ -31,15 +31,15 @@ Publication
   **Zhijie Chen**, Qiaobo Li, Arindam Banerjee. NeurIPS 2025. \
   **TLDR:** Develops adaptive distributed learning algorithms with a high-probability communication bound that grows only logarithmically with model dimension.
 
-1.  [Sketched Gaussian Mechanism for Private Federated Learning.]{'https://papers.nips.cc/paper_files/paper/2025/file/bef4c645dd0754c36c55b75af8c57216-Paper-Conference.pdf'} \
+1.  [Sketched Gaussian Mechanism for Private Federated Learning.]('https://papers.nips.cc/paper_files/paper/2025/file/bef4c645dd0754c36c55b75af8c57216-Paper-Conference.pdf') \
   Qiaobo Li, **Zhijie Chen**, Arindam Banerjee, NeurIPS Spotlight 2025. \
   **TLDR:** Jointly analyzes sketching and Gaussian noise using Rényi differential privacy to obtain sharper, more flexible privacy guarantees for federated learning.
 
-1. [Truncate without Fear: Module Aggregation and Redistribution in Federated Low-Rank Adaptation.]{'https://openreview.net/pdf?id=U8V2n9kquU'} \
+1. [Truncate without Fear: Module Aggregation and Redistribution in Federated Low-Rank Adaptation.]('https://openreview.net/pdf?id=U8V2n9kquU') \
   **Zhijie Chen**, Yuxing Liu, Tong Zhang, Arindam Banerjee. Modular, Collaborative, and Decentralized Deep Learning Workshop at ICLR 2025. \
   **TLDR:** Uses SVD truncation to aggregate and redistribute federated LoRA updates, with theory showing that truncation error has a negligible effect on convergence guarantees.
 
-1. [Optimization and Generalization Guarantees for Weight Normalization.]{'https://arxiv.org/pdf/2409.08935'} \
+1. [Optimization and Generalization Guarantees for Weight Normalization.]('https://arxiv.org/pdf/2409.08935') \
    Pedro Cisneros-Velarde, **Zhijie Chen**, Sanmi Koyejo, Arindam Banerjee, TMLR, 2025. \
   **TLDR:** Derives a Hessian spectral-norm bound that depends on network width and weight-normalization parameters, helping explain the observed convergence behavior of weight-normalized networks.
 

@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate in Computer Science at the University of Illinois Urbana-Champaign (UIUC), advised by Prof. [Arindam Banerjee](https://arindam.cs.illinois.edu/). I am fortunate to work with Cho-Jui Hsieh, Inderjit Dhillon, and Minjia Zhang.
+I am a PhD candidate in Computer Science at the University of Illinois Urbana-Champaign (UIUC), advised by Prof. [Arindam Banerjee](https://arindam.cs.illinois.edu/). I am also fortunate to work with Cho-Jui Hsieh, Inderjit Dhillon, and Minjia Zhang.
 
-My research focuses on **efficient machine learning optimization through parameter-space geometry**, with an emphasis on large language models. I combine theoretical analysis with empirical studies to understand how the structure of model parameters and updates can guide efficient training and adaptation.
+My research focuses on **efficient machine learning optimization through parameter-space geometry**, with an emphasis on modern deep learning models. I combine theoretical analysis with empirical studies to understand how the structure of model parameters and updates can guide efficient training and adaptation.
 
 My research spans two directions:
 
@@ -51,8 +51,8 @@ Publication
       <p>Jointly analyzes sketching and Gaussian noise using Rényi differential privacy to obtain sharper, more flexible privacy guarantees for federated learning.</p>
     </details>
 
-1. [Truncate without Fear: Module Aggregation and Redistribution in Federated Low-Rank Adaptation.](https://openreview.net/pdf?id=U8V2n9kquU) \
-  **Zhijie Chen**, Yuxing Liu, Tong Zhang, Arindam Banerjee. Modular, Collaborative, and Decentralized Deep Learning Workshop at ICLR 2025.
+1. [Truncate without Fear: Module Aggregation and Redistribution in Federated Low-Rank Adaptation.](https://openreview.net/forum?id=U8V2n9kquU) \
+  **Zhijie Chen**, Yuxing Liu, Arindam Banerjee. Modular, Collaborative, and Decentralized Deep Learning Workshop at ICLR 2025.
 
     <details class="publication-tldr">
       <summary>TL;DR</summary>

@@ -43,4 +43,10 @@ Publication
 
 Experience
 =======
-- Summer 2025, Student Researcher at Google.
+
+- **Microsoft — Applied Science Intern**, June–August 2026. \
+  Built an evaluation harness for a Microsoft Teams agent that coordinates multi-party collaboration. Designed a simulated multi-turn environment and evaluators to make long-horizon, time-sensitive failures reproducible and auditable; the harness became the team's regression gate for model and prompt changes.
+
+- **Google — Student Researcher**, May–December 2025. \
+  Developed steerable language models for fine-grained control of text generation and fine-tuning methods that preserve control when training data contains polarized attribute intensities.
+

@@ -17,22 +17,28 @@ I am also broadly interested in novel machine learning optimization (Muon, Shamp
 Publication
 ======
 1. [SONU: Communication-Efficient Orthonormalized Updates via Sketching]({{ '/files/sonu_paper.pdf' | relative_url }}). \
-  **Zhijie Chen**, Minjia Zhang, Arindam Banerjee. Preprint.
+  **Zhijie Chen**, Minjia Zhang, Arindam Banerjee. Preprint. \
+  **TLDR:** Uses gradient sketching to reduce communication in distributed Muon-style optimization while matching Dion’s perplexity trajectory in LLM post-training experiments.
 
 1. [CoSteer: Federated Steering under Heterogeneous Attribute Coverage]({{ '/files/costeer_paper.pdf' | relative_url }}). \
-  **Zhijie Chen**, Wei-Cheng Chang, Si Si, Ngot Bui, Cho-Jui Hsieh, Arindam Banerjee, Inderjit Dhillon. Preprint.
+  **Zhijie Chen**, Wei-Cheng Chang, Si Si, Ngot Bui, Cho-Jui Hsieh, Arindam Banerjee, Inderjit Dhillon. Preprint. \
+  **TLDR:** Combines complementary attribute supervision across clients to learn a shared steering direction and calibration curve, enabling fine-grained generation control while preserving client-specific adaptation.
 
 1. Sketched Adaptive Distributed Learning: A Sharp Convergence Analysis. \
-  **Zhijie Chen**, Qiaobo Li, Arindam Banerjee. NeurIPS 2025.
+  **Zhijie Chen**, Qiaobo Li, Arindam Banerjee. NeurIPS 2025. \
+  **TLDR:** Develops adaptive distributed learning algorithms with a high-probability communication bound that grows only logarithmically with model dimension.
 
 1.  Sketched Gaussian Mechanism for Private Federated Learning. \
-  Qiaobo Li, **Zhijie Chen**, Arindam Banerjee, NeurIPS Spotlight 2025.
+  Qiaobo Li, **Zhijie Chen**, Arindam Banerjee, NeurIPS Spotlight 2025. \
+  **TLDR:** Jointly analyzes sketching and Gaussian noise using Rényi differential privacy to obtain sharper, more flexible privacy guarantees for federated learning.
 
 1. Truncate without Fear: Module Aggregation and Redistribution in Federated Low-Rank Adaptation. \
-  **Zhijie Chen**, Yuxing Liu, Tong Zhang, Arindam Banerjee. Modular, Collaborative, and Decentralized Deep Learning Workshop at ICLR 2025. 
+  **Zhijie Chen**, Yuxing Liu, Tong Zhang, Arindam Banerjee. Modular, Collaborative, and Decentralized Deep Learning Workshop at ICLR 2025. \
+  **TLDR:** Uses SVD truncation to aggregate and redistribute federated LoRA updates, with theory showing that truncation error has a negligible effect on convergence guarantees.
 
 1. Optimization and Generalization Guarantees for Weight Normalization. \
-   Pedro Cisneros-Velarde, **Zhijie Chen**, Sanmi Koyejo, Arindam Banerjee, TMLR, 2025.
+   Pedro Cisneros-Velarde, **Zhijie Chen**, Sanmi Koyejo, Arindam Banerjee, TMLR, 2025. \
+  **TLDR:** Derives a Hessian spectral-norm bound that depends on network width and weight-normalization parameters, helping explain the observed convergence behavior of weight-normalized networks.
 
 
 Experience

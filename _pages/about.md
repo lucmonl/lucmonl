@@ -18,7 +18,7 @@ My research spans two directions:
 
 
 ## Publications
-1. [SONU: Communication-Efficient Orthonormalized Updates via Sketching]({{ '/files/sonu_paper.pdf' | relative_url }}). \
+1. [SONU: Communication-Efficient Orthonormalized Updates via Sketching](https://github.com/lucmonl/lucmonl/blob/master/files/sonu_paper.pdf). \
   **Zhijie Chen**, Minjia Zhang, Arindam Banerjee. Preprint.
 
     <details class="publication-tldr">
@@ -26,7 +26,7 @@ My research spans two directions:
       <p>Uses gradient sketching to reduce communication in distributed Muon-style optimization while matching Dion’s perplexity trajectory in LLM post-training experiments.</p>
     </details>
 
-1. [CoSteer: Federated Steering under Heterogeneous Attribute Coverage]({{ '/files/costeer_paper.pdf' | relative_url }}). \
+1. [CoSteer: Federated Steering under Heterogeneous Attribute Coverage](https://github.com/lucmonl/lucmonl/blob/master/files/costeer_paper.pdf). \
   **Zhijie Chen**, Wei-Cheng Chang, Si Si, Ngot Bui, Cho-Jui Hsieh, Arindam Banerjee, Inderjit Dhillon. Preprint.
 
     <details class="publication-tldr">

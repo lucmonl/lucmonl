@@ -17,13 +17,12 @@ My research spans two directions:
 - **Geometry-guided learning from limited supervision:** I develop algorithms that leverage geometric structure in parameter space to make more effective use of sparse or heterogeneous supervision. For example, shared steering enables controllable generation beyond local supervision while preserving client-specific behavior.
 
 
-Publication
-======
+## Publications
 1. [SONU: Communication-Efficient Orthonormalized Updates via Sketching]({{ '/files/sonu_paper.pdf' | relative_url }}). \
   **Zhijie Chen**, Minjia Zhang, Arindam Banerjee. Preprint.
 
     <details class="publication-tldr">
-      <summary>TLDR</summary>
+      <summary>TL;DR</summary>
       <p>Uses gradient sketching to reduce communication in distributed Muon-style optimization while matching Dion’s perplexity trajectory in LLM post-training experiments.</p>
     </details>
 
@@ -68,8 +67,7 @@ Publication
     </details>
 
 
-Experience
-=======
+## Experience
 
 - **Microsoft — Applied Science Intern**, June–August 2026. \
   Built an evaluation harness for a Microsoft Teams agent that coordinates multi-party collaboration. Designed a simulated multi-turn environment and evaluators to make long-horizon, time-sensitive failures reproducible and auditable; the harness became the team's regression gate for model and prompt changes.

@@ -17,7 +17,7 @@ My research spans two directions:
 - **Geometry-guided learning from limited supervision:** I develop algorithms that leverage geometric structure in parameter space to make more effective use of sparse or heterogeneous supervision. For example, shared steering enables controllable generation beyond local supervision while preserving client-specific behavior.
 
 
-## Publications
+## Selected Publications
 1. [SONU: Communication-Efficient Orthonormalized Updates via Sketching](https://lucmonl.github.io/lucmonl/files/sonu_paper.pdf). \
   **Zhijie Chen**, Minjia Zhang, Arindam Banerjee. Preprint.
 
@@ -43,7 +43,7 @@ My research spans two directions:
     </details>
 
 1.  [Sketched Gaussian Mechanism for Private Federated Learning.](https://papers.nips.cc/paper_files/paper/2025/file/bef4c645dd0754c36c55b75af8c57216-Paper-Conference.pdf) \
-  Qiaobo Li, **Zhijie Chen**, Arindam Banerjee, NeurIPS Spotlight 2025.
+  Qiaobo Li, **Zhijie Chen**, Arindam Banerjee, NeurIPS  2025 Spotlight.
 
     <details class="publication-tldr">
       <summary>TL;DR</summary>

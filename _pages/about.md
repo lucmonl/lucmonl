@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate in Computer Science at the University of Illinois Urbana-Champaign (UIUC), advised by Prof. [Arindam Banerjee](https://arindam.cs.illinois.edu/). I am also fortunate to work with Cho-Jui Hsieh, Inderjit Dhillon, and Minjia Zhang.
+I am a PhD candidate in Computer Science at the University of Illinois Urbana-Champaign (UIUC), advised by Prof. [Arindam Banerjee](https://arindam.cs.illinois.edu/). I am also fortunate to have collaborated with Cho-Jui Hsieh, Inderjit Dhillon, and Minjia Zhang.
 
 My research focuses on **efficient machine learning optimization through parameter-space geometry**, with an emphasis on modern deep learning models. I combine theoretical analysis with empirical studies to understand how the structure of model parameters and updates can guide efficient training and adaptation.
 
